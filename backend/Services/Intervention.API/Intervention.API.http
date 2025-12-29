@@ -1,0 +1,6 @@
+@Intervention.API_HostAddress = http://localhost:5129
+
+GET {{Intervention.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
